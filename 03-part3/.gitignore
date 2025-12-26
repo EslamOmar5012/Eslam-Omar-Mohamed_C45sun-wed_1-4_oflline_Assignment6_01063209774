@@ -1,0 +1,29 @@
+# Dependencies
+/node_modules
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Production artifacts
+/build
+/dist
+/tmp
+
+# npm and yarn lockfiles
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+npm-shrinkwrap.json
+
+# Optional: Editor/OS specific files (e.g., VS Code)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.orig

@@ -1,0 +1,17 @@
+{
+  "name": "03-part3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "queries.js",
+  "scripts": {
+    "start": "node queries.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0"
+  }
+}
